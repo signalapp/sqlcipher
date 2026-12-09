@@ -20,6 +20,9 @@ let package = Package(
             cSettings: [
                 .define("NDEBUG"),
                 .define("SQLITE_HAS_CODEC"),
+                .define("SQLITE_EXTRA_INIT", to: "sqlcipher_extra_init"),
+                .define("SQLITE_EXTRA_INIT_MUTEXED", to: "sqlcipher_extra_init"),
+                .define("SQLITE_EXTRA_SHUTDOWN", to: "sqlcipher_extra_shutdown"),
                 .define("SQLITE_TEMP_STORE", to: "2"),
                 .define("SQLITE_SOUNDEX"),
                 .define("SQLITE_THREADSAFE"),
